@@ -83,4 +83,4 @@ jupyter notebook
 
 ## Contact
 
-**Phyo Myat Oo** — [LinkedIn](https://www.linkedin.com/in/phyo-myat-oo-8aa753317/) · `phyomyatoo.work.1999@gmail.com`
+**Phyo Myat Oo** — [LinkedIn](https://www.linkedin.com/in/phyo-myat-oo/) · `phyomyatoo.work.1999@gmail.com`
