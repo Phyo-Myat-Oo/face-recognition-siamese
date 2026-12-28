@@ -1,0 +1,19 @@
+# Python & bytecode
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model weights & archives
+*.pth
+*.pt
+*.zip
+
+# Jupyter & OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
